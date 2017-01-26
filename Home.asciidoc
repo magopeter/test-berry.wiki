@@ -1,0 +1,11 @@
+Welcome to the test-berry wiki!
+---
+notes from Raspberry Pi:
+
+https://www.raspberrypi.org/documentation/remote-access/access-over-Internet/README.md
+https://docs.dataplicity.com/
+https://docs.dataplicity.com/docs/getting-started-with-dataplicity
+https://docs.dataplicity.com/docs/make-your-pi-speak
+
+
+https://www.raspberrypi.org/documentation/remote-access/vnc/
